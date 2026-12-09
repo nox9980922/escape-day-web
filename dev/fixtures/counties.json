@@ -1,0 +1,378 @@
+{
+  "counties": [
+    {
+      "slug": "taipei",
+      "name": "台北市",
+      "region": "北部",
+      "center": {
+        "lat": 25.085,
+        "lng": 121.56
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=101&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=101&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=101&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 48,
+      "roomCount": 2,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "new-taipei",
+      "name": "新北市",
+      "region": "北部",
+      "center": {
+        "lat": 24.985,
+        "lng": 121.645
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=102&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=102&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=102&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 30,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "keelung",
+      "name": "基隆市",
+      "region": "北部",
+      "center": {
+        "lat": 25.125,
+        "lng": 121.71
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=103&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=103&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=103&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "taoyuan",
+      "name": "桃園市",
+      "region": "北部",
+      "center": {
+        "lat": 24.855,
+        "lng": 121.225
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=104&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=104&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=104&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 18,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "hsinchu-city",
+      "name": "新竹市",
+      "region": "北部",
+      "center": {
+        "lat": 24.79,
+        "lng": 120.955
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=105&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=105&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=105&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 9,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "hsinchu-county",
+      "name": "新竹縣",
+      "region": "北部",
+      "center": {
+        "lat": 24.685,
+        "lng": 121.16
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=105&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=105&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=105&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 3,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "yilan",
+      "name": "宜蘭縣",
+      "region": "東部",
+      "center": {
+        "lat": 24.65,
+        "lng": 121.645
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=107&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=107&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=107&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 2,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "miaoli",
+      "name": "苗栗縣",
+      "region": "中部",
+      "center": {
+        "lat": 24.5,
+        "lng": 120.94
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=201&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=201&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=201&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "taichung",
+      "name": "台中市",
+      "region": "中部",
+      "center": {
+        "lat": 24.22,
+        "lng": 120.96
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=202&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=202&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=202&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 35,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "changhua",
+      "name": "彰化縣",
+      "region": "中部",
+      "center": {
+        "lat": 24.0,
+        "lng": 120.47
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=203&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=203&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=203&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 4,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "nantou",
+      "name": "南投縣",
+      "region": "中部",
+      "center": {
+        "lat": 23.845,
+        "lng": 120.985
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=204&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=204&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=204&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "yunlin",
+      "name": "雲林縣",
+      "region": "中部",
+      "center": {
+        "lat": 23.665,
+        "lng": 120.43
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=205&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=205&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=205&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "chiayi-city",
+      "name": "嘉義市",
+      "region": "南部",
+      "center": {
+        "lat": 23.475,
+        "lng": 120.445
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=301&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=301&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=301&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 3,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "chiayi-county",
+      "name": "嘉義縣",
+      "region": "南部",
+      "center": {
+        "lat": 23.385,
+        "lng": 120.545
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=302&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=302&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=302&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "tainan",
+      "name": "台南市",
+      "region": "南部",
+      "center": {
+        "lat": 23.15,
+        "lng": 120.345
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=303&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=303&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=303&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 22,
+      "roomCount": 6,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "kaohsiung",
+      "name": "高雄市",
+      "region": "南部",
+      "center": {
+        "lat": 22.97,
+        "lng": 120.61
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=304&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=304&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=304&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 28,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "pingtung",
+      "name": "屏東縣",
+      "region": "南部",
+      "center": {
+        "lat": 22.39,
+        "lng": 120.66
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=305&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=305&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=305&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "hualien",
+      "name": "花蓮縣",
+      "region": "東部",
+      "center": {
+        "lat": 23.735,
+        "lng": 121.365
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=401&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=401&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=401&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 1,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "taitung",
+      "name": "台東縣",
+      "region": "東部",
+      "center": {
+        "lat": 22.7,
+        "lng": 121.17
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=402&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=402&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=402&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": "2026-12-06T10:00:00+08:00"
+    },
+    {
+      "slug": "penghu",
+      "name": "澎湖縣",
+      "region": "離島",
+      "center": {
+        "lat": 23.475,
+        "lng": 119.525
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=500&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=500&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=500&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": null
+    },
+    {
+      "slug": "kinmen",
+      "name": "金門縣",
+      "region": "離島",
+      "center": {
+        "lat": 24.465,
+        "lng": 118.305
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=500&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=500&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=500&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": null
+    },
+    {
+      "slug": "lienchiang",
+      "name": "連江縣",
+      "region": "離島",
+      "center": {
+        "lat": 26.165,
+        "lng": 120.21
+      },
+      "escapeBar": {
+        "all": "https://escape.bar/games?city=500&status=active&sort=rating_desc",
+        "intermediate": "https://escape.bar/games?city=500&tags=2&status=active&sort=rating_desc",
+        "expert": "https://escape.bar/games?city=500&tags=3&status=active&sort=rating_desc"
+      },
+      "studioCount": 0,
+      "roomCount": 0,
+      "scannedAt": null
+    }
+  ]
+}

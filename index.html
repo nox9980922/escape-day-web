@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>密室一日遊</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+
+  <!--
+    部署時要填的設定。本機開發可以用網址參數覆寫（只在 localhost 有效，見 js/env.js）。
+
+    ★ 寫成 JSON，不是一段會執行的 <script>：_headers 的 Content-Security-Policy 不准
+      頁面裡有直接寫在 HTML 裡的程式。type="application/json" 的區塊瀏覽器不會執行，
+      由下一行的 js/site-config.js 讀出來。
+    ★ 換後端網址時，_headers 的 connect-src 也要加上那個主機，否則瀏覽器會擋下
+      所有 API 請求（tests/site-config.test.mjs 會抓到）。
+    ★ 這裡的值都不是祕密：Google 登入的 Client ID 和 Maps「瀏覽器」金鑰本來就會出現在
+      網頁上。Maps 瀏覽器金鑰一定要在 Google Cloud 限制「只能從這個網站的網址使用」，
+      做法見 meta repo README 的 Part D。後端用的 Maps「伺服器」金鑰絕對不能放這裡。
+  -->
+  <script type="application/json" id="site-config">
+    {
+      "__ESCAPE_DAY_SITE_NAME__": "密室一日遊",
+      "__ESCAPE_DAY_API_HOST__": "https://escape-day-api.onrender.com",
+      "__GOOGLE_CLIENT_ID__": "",
+      "__GOOGLE_MAPS_KEY__": "",
+      "__GOOGLE_MAP_ID__": ""
+    }
+  </script>
+  <script src="/js/site-config.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <div id="app" class="app"></div>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

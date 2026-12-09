@@ -1,0 +1,31 @@
+# Cloudflare 靜態站的回應標頭（https://developers.cloudflare.com/workers/static-assets/headers/）。
+#
+# Content-Security-Policy：限制頁面能從哪裡載入程式、能把資料送到哪裡。
+#
+#   connect-src  自家後端（index.html 的 __ESCAPE_DAY_API_HOST__）、Google 登入元件、
+#                Google 地圖。就算頁面被塞進惡意程式，也沒辦法把登入憑證送去別的主機。
+#   script-src   自己、Google 登入元件（accounts.google.com/gsi/client）、Google 地圖。
+#
+# Google 地圖的主機照 Google 文件「Content Security Policy guide」的 allowlist 範例
+# （developers.google.com/maps/documentation/javascript/content-security-policy）：
+#   script-src  https://*.googleapis.com https://*.gstatic.com *.google.com
+#               https://*.ggpht.com *.googleusercontent.com blob: 'unsafe-eval'
+#   img-src     https://*.googleapis.com https://*.gstatic.com *.google.com *.googleusercontent.com data:
+#   connect-src https://*.googleapis.com *.google.com https://*.gstatic.com data: blob:
+#   frame-src   *.google.com    font-src https://fonts.gstatic.com    worker-src blob:
+# Google 登入元件照它自己文件列的四條：script-src、frame-src、connect-src、style-src。
+#
+# ★ script-src 沒有 'unsafe-inline'：頁面裡不能有直接寫在 HTML 裡的程式，這是擋注入
+#   攻擊的主要防線。Google 的 allowlist 範例有寫 'unsafe-inline'，我們刻意不加：
+#   地圖是用 js/map.js 動態載入外部檔案，不需要行內程式。
+# ★ 'unsafe-eval' 是為了 Google 地圖：Google 的兩個範例（strict 與 allowlist）都有它，
+#   文件沒說哪些功能需要。少了它而地圖有問題時，主控台會出現「Refused to evaluate」。
+# ★ style-src 有 'unsafe-inline'：Google 地圖與登入元件會在元素上直接設 style。
+# ★ 新的後端主機要加進 connect-src（tests/site-config.test.mjs 會比對 index.html）。
+# ★ 本機開發用 python -m http.server，不套這些標頭。
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client https://*.googleapis.com https://*.gstatic.com *.google.com https://*.ggpht.com *.googleusercontent.com blob: 'unsafe-eval'; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.googleapis.com https://*.gstatic.com *.google.com *.googleusercontent.com; connect-src 'self' https://escape-day-api.onrender.com https://accounts.google.com/gsi/ https://*.googleapis.com *.google.com https://*.gstatic.com data: blob:; frame-src https://accounts.google.com/gsi/ *.google.com; worker-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()

@@ -1,0 +1,76 @@
+{
+  "county": "tainan",
+  "studios": [
+    {
+      "placeId": "DemoPlace_StudioA",
+      "name": "示範解謎工作室",
+      "address": "台南市中西區示範路1號",
+      "location": {
+        "lat": 22.9927,
+        "lng": 120.2016
+      },
+      "rating": 4.8,
+      "ratingCount": 1520,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+      "website": "https://example.com/demo-studio",
+      "status": "OPERATIONAL"
+    },
+    {
+      "placeId": "DemoPlace_StudioC",
+      "name": "範例實境解謎所",
+      "address": "台南市安平區示範路3號",
+      "location": {
+        "lat": 23.0008,
+        "lng": 120.1612
+      },
+      "rating": 4.9,
+      "ratingCount": 412,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+      "website": "https://example.com/demo-studio",
+      "status": "OPERATIONAL"
+    },
+    {
+      "placeId": "DemoPlace_StudioB",
+      "name": "示範密室館",
+      "address": "台南市東區示範路2號",
+      "location": {
+        "lat": 22.9862,
+        "lng": 120.2238
+      },
+      "rating": 4.6,
+      "ratingCount": 830,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+      "website": "https://example.com/demo-studio",
+      "status": "OPERATIONAL"
+    },
+    {
+      "placeId": "DemoPlace_StudioD",
+      "name": "示範逃脫工坊",
+      "address": "台南市北區示範路6號",
+      "location": {
+        "lat": 22.99,
+        "lng": 120.21
+      },
+      "rating": 4.4,
+      "ratingCount": 260,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+      "website": "https://example.com/demo-studio",
+      "status": "OPERATIONAL"
+    },
+    {
+      "placeId": "DemoPlace_StudioE",
+      "name": "範例謎題屋",
+      "address": "台南市南區示範路7號",
+      "location": {
+        "lat": 22.99,
+        "lng": 120.21
+      },
+      "rating": 4.2,
+      "ratingCount": 95,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+      "website": "https://example.com/demo-studio",
+      "status": "OPERATIONAL"
+    }
+  ],
+  "attribution": "Google 地圖"
+}

@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "placeId": "DemoPlace_Search1",
+      "name": "示範地點：台南車站（示範）",
+      "address": "台南市東區（示範地址）",
+      "location": {
+        "lat": 22.9971,
+        "lng": 120.2126
+      }
+    },
+    {
+      "placeId": "DemoPlace_Search2",
+      "name": "範例地點：台南轉運站（示範）",
+      "address": "台南市東區（示範地址）",
+      "location": {
+        "lat": 22.9935,
+        "lng": 120.218
+      }
+    }
+  ],
+  "attribution": "Google 地圖"
+}

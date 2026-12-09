@@ -1,0 +1,20 @@
+{
+  "county": "taipei",
+  "studios": [
+    {
+      "placeId": "DemoPlace_TaipeiA",
+      "name": "示範台北工作室",
+      "address": "台北市中正區示範路8號",
+      "location": {
+        "lat": 25.044,
+        "lng": 121.514
+      },
+      "rating": 4.7,
+      "ratingCount": 2310,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+      "website": "https://example.com/demo-studio",
+      "status": "OPERATIONAL"
+    }
+  ],
+  "attribution": "Google 地圖"
+}

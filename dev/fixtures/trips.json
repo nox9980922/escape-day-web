@@ -1,0 +1,60 @@
+{
+  "trips": [
+    {
+      "id": 10,
+      "title": "台南一日三刷（示範）",
+      "date": "2026-12-20",
+      "county": "tainan",
+      "party": 4,
+      "arriveEarlyMin": 15,
+      "origin": {
+        "label": "",
+        "address": "台北車站",
+        "placeId": null,
+        "departAt": "07:00"
+      },
+      "end": {
+        "label": "今晚住的地方",
+        "address": "台南市中西區示範路9號",
+        "placeId": null
+      },
+      "bookings": [
+        {
+          "roomId": 2,
+          "label": "",
+          "address": "",
+          "placeId": null,
+          "start": "10:00",
+          "durationMin": null
+        },
+        {
+          "roomId": 3,
+          "label": "",
+          "address": "",
+          "placeId": null,
+          "start": "13:00",
+          "durationMin": null
+        },
+        {
+          "roomId": 4,
+          "label": "",
+          "address": "",
+          "placeId": null,
+          "start": "15:00",
+          "durationMin": null
+        }
+      ],
+      "modes": [
+        "scooter",
+        "drive",
+        "shared-scooter",
+        "mrt",
+        "bus",
+        "tra",
+        "hsr",
+        "walk"
+      ],
+      "updatedAt": "2026-12-08T10:00:00+08:00"
+    }
+  ]
+}

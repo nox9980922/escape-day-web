@@ -1,0 +1,141 @@
+{
+  "place": {
+    "placeId": "DemoPlace_StudioB",
+    "name": "示範密室館",
+    "address": "台南市東區示範路2號",
+    "location": {
+      "lat": 22.9862,
+      "lng": 120.2238
+    },
+    "rating": 4.6,
+    "ratingCount": 830,
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+    "website": "https://example.com/demo-studio",
+    "status": "OPERATIONAL",
+    "weekdayText": [
+      "星期一: 休息",
+      "星期二: 10:00 – 22:00",
+      "星期三: 10:00 – 22:00",
+      "星期四: 10:00 – 22:00",
+      "星期五: 10:00 – 22:00",
+      "星期六: 10:00 – 22:00",
+      "星期日: 10:00 – 22:00"
+    ],
+    "periods": [
+      {
+        "open": {
+          "day": 0,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 0,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 2,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 2,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 3,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 3,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 4,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 4,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 5,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 5,
+          "hour": 22,
+          "minute": 0
+        }
+      },
+      {
+        "open": {
+          "day": 6,
+          "hour": 10,
+          "minute": 0
+        },
+        "close": {
+          "day": 6,
+          "hour": 22,
+          "minute": 0
+        }
+      }
+    ],
+    "closedWeekdays": [
+      1
+    ]
+  },
+  "reviews": [
+    {
+      "text": "（示範評論）這是我們今年玩過最喜歡的一場！劇情有起承轉合，遊戲結束後關主還很用心地帶大家回顧，把整個故事串起來。店家很乾淨、有置物櫃，等候區也很舒服。雖然難度標高手，但提示制度友善，不用擔心完全出不來。",
+      "language": "zh-Hant",
+      "rating": 5,
+      "when": "2 個月前",
+      "publishTime": "2026-11-17T08:00:00Z",
+      "author": "示範玩家 3",
+      "authorUrl": "",
+      "reviewUrl": "",
+      "spoiler": false,
+      "mentionsRoom": false
+    },
+    {
+      "text": "（示範評論）整體體驗很好，燈光和音效營造的氣氛很到位。機關的觸發很順，沒有遇到卡住或壞掉的情況。扣一分是因為中段有一題比較需要靈感，我們卡了快十五分鐘。建議至少四人以上，分工會比較順。",
+      "language": "zh-Hant",
+      "rating": 4,
+      "when": "1 個月前",
+      "publishTime": "2026-11-17T08:00:00Z",
+      "author": "示範玩家 2",
+      "authorUrl": "",
+      "reviewUrl": "",
+      "spoiler": false,
+      "mentionsRoom": false
+    },
+    {
+      "text": "（示範評論）還不錯。",
+      "language": "zh-Hant",
+      "rating": 3,
+      "when": "5 個月前",
+      "publishTime": "2026-11-17T08:00:00Z",
+      "author": "示範玩家 5",
+      "authorUrl": "",
+      "reviewUrl": "",
+      "spoiler": false,
+      "mentionsRoom": false
+    }
+  ],
+  "attribution": "Google 地圖"
+}

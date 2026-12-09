@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 純文字頁：不需要任何程式，所以這頁自己再加一層更嚴的 CSP（跟 _headers 的同時生效）。 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>隱私權說明｜密室一日遊</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="main doc">
+    <p class="small"><a href="/">← 回到密室一日遊</a></p>
+    <h1>隱私權說明</h1>
+    <p class="muted small">最後更新：2026-12-08</p>
+
+    <p>密室一日遊是私人網站，只有架站的人放進白名單的 Google 帳號可以登入。這一頁說明網站會記下什麼、存在哪裡、會送到哪裡。</p>
+
+    <h2>伺服器記下的資料</h2>
+    <ul>
+      <li><strong>帳號</strong>：Google 帳號的 email、名稱與帳號編號，以及最後登入時間。用來確認你在白名單裡。</li>
+      <li><strong>登入狀態</strong>：登入時發給你的 token，資料庫只存它的雜湊值與最後使用時間。90 天沒用就失效。</li>
+      <li><strong>行程</strong>：你按「儲存」的行程，包括你自己打的地名、地址、預約時間，以及 Google 的地點編號。只有你自己看得到。</li>
+      <li><strong>密室資料</strong>：所有登入的人共用一份。新增或修改時，會記下是哪個帳號改的。</li>
+      <li><strong>Google 查詢次數</strong>：每個帳號每天用了幾次 Google 查詢，用來控制費用。</li>
+      <li><strong>PTT 搜尋快取</strong>：搜尋過的主題名稱，以及 PTT 回來的標題、日期與連結，保留 6 小時。</li>
+    </ul>
+
+    <h2>不會記下的資料</h2>
+    <ul>
+      <li>Google 地圖的店名、地址、評分、評論、營業時間與路線：都是每次即時向 Google 查詢，只放在你的瀏覽器記憶體裡，關掉頁面就沒了。資料庫只存 Google 的地點編號（place_id）。</li>
+      <li>規劃結果：每次按「規劃路線」時即時計算，不存。</li>
+      <li>你的所在位置：網站不會讀取你的定位。</li>
+    </ul>
+
+    <h2>存在你瀏覽器裡的資料</h2>
+    <p>瀏覽器的 localStorage 會存兩樣東西：登入 token，以及「排行程」畫面還沒儲存的草稿。登出會清掉 token；清除這個網站的瀏覽資料會清掉兩者。網站本身不設 cookie。</p>
+
+    <h2>會送到哪些服務</h2>
+    <ul>
+      <li><strong>Google</strong>：登入（Google 帳號）；地點搜尋、評論、營業時間、路線與地圖（Google Maps Platform）。查地點或規劃路線時，你輸入的地名、地址會送給 Google。Google 怎麼處理這些資料，見 <a href="https://www.google.com/policies/privacy" rel="noopener noreferrer">Google 隱私權政策</a>。網頁上的 Google 地圖與登入元件可能會設定 Google 自己的 cookie。</li>
+      <li><strong>PTT</strong>：搜尋心得時，伺服器會把密室的主題名稱送到 PTT 的搜尋頁。不會送出你的帳號資料。</li>
+      <li><strong>主機服務</strong>：網頁放在 Cloudflare，伺服器在 Render（新加坡），資料庫在 Neon（新加坡）。</li>
+    </ul>
+
+    <h2>刪除資料</h2>
+    <p>行程可以在「我的行程」自己刪除，刪了就無法復原。要刪除帳號或其他資料，請聯絡架站的人。</p>
+  </main>
+</body>
+</html>

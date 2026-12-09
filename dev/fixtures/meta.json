@@ -1,0 +1,204 @@
+{
+  "vocab": {
+    "categories": [
+      "密室逃脫",
+      "實境解謎",
+      "沉浸式劇場",
+      "角色扮演",
+      "其他"
+    ],
+    "tags": [
+      "恐怖",
+      "劇情",
+      "機關",
+      "解謎",
+      "推理",
+      "陣營",
+      "角色扮演",
+      "沉浸",
+      "動作",
+      "歡樂",
+      "親子",
+      "互動演員",
+      "戶外"
+    ],
+    "difficulties": [
+      {
+        "key": "beginner",
+        "label": "新手"
+      },
+      {
+        "key": "intermediate",
+        "label": "中手"
+      },
+      {
+        "key": "expert",
+        "label": "高手"
+      },
+      {
+        "key": "unknown",
+        "label": "未標示"
+      }
+    ]
+  },
+  "transport": {
+    "groups": [
+      {
+        "key": "own",
+        "label": "自己騎／開"
+      },
+      {
+        "key": "shared",
+        "label": "共享運具"
+      },
+      {
+        "key": "transit",
+        "label": "大眾運輸"
+      },
+      {
+        "key": "walk",
+        "label": "步行"
+      }
+    ],
+    "modes": [
+      {
+        "key": "scooter",
+        "label": "機車",
+        "group": "own",
+        "overheadMin": 3,
+        "overheadNote": "含停車、戴安全帽 3 分"
+      },
+      {
+        "key": "drive",
+        "label": "開車",
+        "group": "own",
+        "overheadMin": 8,
+        "overheadNote": "含找停車位 8 分"
+      },
+      {
+        "key": "shared-scooter",
+        "label": "共享機車",
+        "group": "shared",
+        "overheadMin": 8,
+        "overheadNote": "含找車解鎖 5 分、還車 3 分"
+      },
+      {
+        "key": "mrt",
+        "label": "捷運",
+        "group": "transit",
+        "overheadMin": 0,
+        "overheadNote": "含輕軌；時間已含走路和等車"
+      },
+      {
+        "key": "bus",
+        "label": "公車",
+        "group": "transit",
+        "overheadMin": 0,
+        "overheadNote": "時間已含走路和等車"
+      },
+      {
+        "key": "tra",
+        "label": "火車",
+        "group": "transit",
+        "overheadMin": 0,
+        "overheadNote": "台鐵；時間已含走路和等車"
+      },
+      {
+        "key": "hsr",
+        "label": "高鐵",
+        "group": "transit",
+        "overheadMin": 0,
+        "overheadNote": "時間已含走路和等車"
+      },
+      {
+        "key": "walk",
+        "label": "步行",
+        "group": "walk",
+        "overheadMin": 0,
+        "overheadNote": ""
+      }
+    ],
+    "walkMaxMin": 25
+  },
+  "sharedScooter": {
+    "checkedOn": "2026-12-08",
+    "counties": {
+      "taipei": [
+        {
+          "name": "WeMo",
+          "area": "全區"
+        },
+        {
+          "name": "GoShare",
+          "area": ""
+        },
+        {
+          "name": "iRent",
+          "area": "WeMo 車輛"
+        }
+      ],
+      "new-taipei": [
+        {
+          "name": "WeMo",
+          "area": "板橋、新店、中和、永和、三重、蘆洲、新莊、淡水"
+        },
+        {
+          "name": "GoShare",
+          "area": ""
+        },
+        {
+          "name": "iRent",
+          "area": "WeMo 車輛"
+        }
+      ],
+      "taoyuan": [
+        {
+          "name": "GoShare",
+          "area": ""
+        }
+      ],
+      "hsinchu-city": [
+        {
+          "name": "iRent",
+          "area": "東區"
+        }
+      ],
+      "hsinchu-county": [
+        {
+          "name": "iRent",
+          "area": "竹北、寶山"
+        }
+      ],
+      "taichung": [
+        {
+          "name": "WeMo",
+          "area": ""
+        }
+      ],
+      "tainan": [
+        {
+          "name": "GoShare",
+          "area": "東區、北區、中西區"
+        }
+      ],
+      "kaohsiung": [
+        {
+          "name": "WeMo",
+          "area": "左營、三民、鼓山、前金、新興、鹽埕、苓雅、前鎮、鳳山"
+        }
+      ],
+      "yunlin": [
+        {
+          "name": "GoShare",
+          "area": "斗六、西螺"
+        }
+      ]
+    }
+  },
+  "limits": {
+    "maxBookings": 8,
+    "arriveEarlyDefault": 15,
+    "dailyGoogleCalls": 400
+  },
+  "mapsConfigured": true
+}

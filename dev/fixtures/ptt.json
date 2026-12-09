@@ -1,0 +1,39 @@
+{
+  "query": "失落的鐘樓（示範）",
+  "board": "True-Escape",
+  "results": [
+    {
+      "title": "[心得] 失落的鐘樓（示範） 無雷心得",
+      "url": "https://www.ptt.cc/bbs/True-Escape/M.1764900000.A.1A2.html",
+      "date": "2025-12-05",
+      "push": 12,
+      "category": "心得",
+      "spoiler": "無雷"
+    },
+    {
+      "title": "[心得] 示範解謎工作室 兩場連刷 微雷（示範）",
+      "url": "https://www.ptt.cc/bbs/True-Escape/M.1763000000.A.2B3.html",
+      "date": "2025-11-13",
+      "push": 100,
+      "category": "心得",
+      "spoiler": "微雷"
+    },
+    {
+      "title": "[心得] 失落的鐘樓（示範） 有雷 結局討論",
+      "url": "https://www.ptt.cc/bbs/True-Escape/M.1761000000.A.4D5.html",
+      "date": "2025-10-21",
+      "push": -10,
+      "category": "心得",
+      "spoiler": "有雷"
+    },
+    {
+      "title": "[問題] 失落的鐘樓（示範）適合新手嗎",
+      "url": "https://www.ptt.cc/bbs/True-Escape/M.1762000000.A.3C4.html",
+      "date": "2025-11-01",
+      "push": 3,
+      "category": "問題",
+      "spoiler": ""
+    }
+  ],
+  "searchUrl": "https://www.ptt.cc/bbs/True-Escape/search?q=%E5%A4%B1%E8%90%BD%E7%9A%84%E9%90%98%E6%A8%93%EF%BC%88%E7%A4%BA%E7%AF%84%EF%BC%89"
+}

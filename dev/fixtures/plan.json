@@ -1,0 +1,897 @@
+{
+  "date": "2026-12-20",
+  "county": "tainan",
+  "countyName": "台南市",
+  "generatedAt": "2026-12-08T10:00+08:00",
+  "arriveEarlyMin": 15,
+  "stops": [
+    {
+      "kind": "origin",
+      "label": "台北車站",
+      "query": "台北車站",
+      "placeId": null,
+      "county": "taipei",
+      "start": "07:00",
+      "end": null,
+      "durationMin": null,
+      "roomId": null,
+      "location": {
+        "lat": 25.0478,
+        "lng": 121.517
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99"
+    },
+    {
+      "kind": "room",
+      "label": "示範解謎工作室・失落的鐘樓（示範）",
+      "query": "台南市中西區示範路1號",
+      "placeId": "DemoPlace_StudioA",
+      "county": "tainan",
+      "start": "10:00",
+      "end": "11:30",
+      "durationMin": 90,
+      "roomId": 2,
+      "location": {
+        "lat": 22.9927,
+        "lng": 120.2016
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&query_place_id=DemoPlace_StudioA"
+    },
+    {
+      "kind": "room",
+      "label": "示範密室館・午夜病院（示範）",
+      "query": "台南市東區示範路2號",
+      "placeId": "DemoPlace_StudioB",
+      "county": "tainan",
+      "start": "13:00",
+      "end": "14:15",
+      "durationMin": 75,
+      "roomId": 3,
+      "location": {
+        "lat": 22.9862,
+        "lng": 120.2238
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&query_place_id=DemoPlace_StudioB"
+    },
+    {
+      "kind": "room",
+      "label": "範例實境解謎所・港口的最後一封信（示範）",
+      "query": "台南市安平區示範路3號",
+      "placeId": "DemoPlace_StudioC",
+      "county": "tainan",
+      "start": "15:00",
+      "end": "16:30",
+      "durationMin": 90,
+      "roomId": 4,
+      "location": {
+        "lat": 23.0008,
+        "lng": 120.1612
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&query_place_id=DemoPlace_StudioC"
+    },
+    {
+      "kind": "end",
+      "label": "今晚住的地方",
+      "query": "台南市中西區示範路9號",
+      "placeId": null,
+      "county": "tainan",
+      "start": null,
+      "end": null,
+      "durationMin": null,
+      "roomId": null,
+      "location": {
+        "lat": 22.996,
+        "lng": 120.199
+      },
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF9%E8%99%9F"
+    }
+  ],
+  "legs": [
+    {
+      "index": 0,
+      "from": "台北車站",
+      "to": "示範解謎工作室・失落的鐘樓（示範）",
+      "earliestDepart": "07:00",
+      "deadline": "09:45",
+      "windowMin": 165,
+      "fastest": "hsr",
+      "feasible": true,
+      "options": [
+        {
+          "mode": "scooter",
+          "label": "機車",
+          "group": "own",
+          "available": true,
+          "travelMin": 520,
+          "leaveAt": "07:00",
+          "arriveAt": "15:40",
+          "slackMin": -355,
+          "feasible": false,
+          "fastest": false,
+          "distanceKm": 344.1,
+          "overheadMin": 3,
+          "overheadNote": "含停車、戴安全帽 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&destination_place_id=DemoPlace_StudioA&travelmode=two-wheeler"
+        },
+        {
+          "mode": "drive",
+          "label": "開車",
+          "group": "own",
+          "available": true,
+          "travelMin": 251,
+          "leaveAt": "07:00",
+          "arriveAt": "11:11",
+          "slackMin": -86,
+          "feasible": false,
+          "fastest": false,
+          "distanceKm": 344.1,
+          "overheadMin": 8,
+          "overheadNote": "含找停車位 8 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&destination_place_id=DemoPlace_StudioA&travelmode=driving"
+        },
+        {
+          "mode": "shared-scooter",
+          "label": "共享機車",
+          "group": "shared",
+          "available": false,
+          "reason": "這一帶查不到共享機車服務（借、還要在同一家的範圍內）。"
+        },
+        {
+          "mode": "mrt",
+          "label": "捷運",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭捷運的路線。"
+        },
+        {
+          "mode": "bus",
+          "label": "公車",
+          "group": "transit",
+          "available": true,
+          "travelMin": 274,
+          "leaveAt": "07:24",
+          "arriveAt": "11:58",
+          "slackMin": -133,
+          "feasible": false,
+          "fastest": false,
+          "distanceKm": 330.9,
+          "overheadMin": 0,
+          "overheadNote": "時間已含走路和等車",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&destination_place_id=DemoPlace_StudioA&travelmode=transit",
+          "transfers": 0,
+          "mixed": false,
+          "lines": [
+            "示範客運 9999"
+          ],
+          "board": "台北轉運站",
+          "alight": "台南轉運站"
+        },
+        {
+          "mode": "tra",
+          "label": "火車",
+          "group": "transit",
+          "available": true,
+          "travelMin": 222,
+          "leaveAt": "07:16",
+          "arriveAt": "10:58",
+          "slackMin": -73,
+          "feasible": false,
+          "fastest": false,
+          "distanceKm": 330.9,
+          "overheadMin": 0,
+          "overheadNote": "台鐵；時間已含走路和等車",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&destination_place_id=DemoPlace_StudioA&travelmode=transit",
+          "transfers": 0,
+          "mixed": false,
+          "lines": [
+            "自強"
+          ],
+          "board": "臺北",
+          "alight": "臺南"
+        },
+        {
+          "mode": "hsr",
+          "label": "高鐵",
+          "group": "transit",
+          "available": true,
+          "travelMin": 151,
+          "leaveAt": "07:06",
+          "arriveAt": "09:37",
+          "slackMin": 8,
+          "feasible": true,
+          "fastest": true,
+          "distanceKm": 330.9,
+          "overheadMin": 0,
+          "overheadNote": "時間已含走路和等車",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8C%97%E8%BB%8A%E7%AB%99&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&destination_place_id=DemoPlace_StudioA&travelmode=transit",
+          "transfers": 1,
+          "mixed": true,
+          "lines": [
+            "台灣高鐵",
+            "區間車"
+          ],
+          "board": "台北",
+          "alight": "台南"
+        },
+        {
+          "mode": "walk",
+          "label": "步行",
+          "group": "walk",
+          "available": false,
+          "reason": "走路要 76 小時 29 分，超過 25 分鐘就不列。"
+        }
+      ],
+      "polyline": "wc{wCgxtdVjkpKf|_G",
+      "food": [
+        {
+          "placeId": "DemoFood_Beef_Leg1",
+          "name": "示範牛肉湯（示範）",
+          "rating": 4.6,
+          "ratingCount": 3200,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 24.329315,
+            "lng": 121.05660999999999
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 1,
+          "passAt": "08:31",
+          "openKnown": true
+        },
+        {
+          "placeId": "DemoFood_Far_Leg1",
+          "name": "範例遠方小館（示範）",
+          "rating": 4.8,
+          "ratingCount": 2100,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 23.815540000000002,
+            "lng": 120.72776
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 7,
+          "passAt": "09:34",
+          "openKnown": false
+        },
+        {
+          "placeId": "DemoFood_Cafe_Leg1",
+          "name": "示範咖啡館（示範）",
+          "rating": 4.5,
+          "ratingCount": 860,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 23.610030000000002,
+            "lng": 120.59622
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 2,
+          "passAt": "09:56",
+          "openKnown": true
+        }
+      ],
+      "gapFood": []
+    },
+    {
+      "index": 1,
+      "from": "示範解謎工作室・失落的鐘樓（示範）",
+      "to": "示範密室館・午夜病院（示範）",
+      "earliestDepart": "11:30",
+      "deadline": "12:45",
+      "windowMin": 75,
+      "fastest": "scooter",
+      "feasible": true,
+      "options": [
+        {
+          "mode": "scooter",
+          "label": "機車",
+          "group": "own",
+          "available": true,
+          "travelMin": 10,
+          "leaveAt": "11:30",
+          "arriveAt": "11:40",
+          "slackMin": 65,
+          "feasible": true,
+          "fastest": true,
+          "distanceKm": 3.1,
+          "overheadMin": 3,
+          "overheadNote": "含停車、戴安全帽 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&origin_place_id=DemoPlace_StudioA&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&destination_place_id=DemoPlace_StudioB&travelmode=two-wheeler"
+        },
+        {
+          "mode": "drive",
+          "label": "開車",
+          "group": "own",
+          "available": true,
+          "travelMin": 17,
+          "leaveAt": "11:30",
+          "arriveAt": "11:47",
+          "slackMin": 58,
+          "feasible": true,
+          "fastest": false,
+          "distanceKm": 3.1,
+          "overheadMin": 8,
+          "overheadNote": "含找停車位 8 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&origin_place_id=DemoPlace_StudioA&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&destination_place_id=DemoPlace_StudioB&travelmode=driving"
+        },
+        {
+          "mode": "shared-scooter",
+          "label": "共享機車",
+          "group": "shared",
+          "available": true,
+          "travelMin": 15,
+          "leaveAt": "11:30",
+          "arriveAt": "11:45",
+          "slackMin": 60,
+          "feasible": true,
+          "fastest": false,
+          "distanceKm": 3.1,
+          "overheadMin": 8,
+          "overheadNote": "含找車解鎖 5 分、還車 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&origin_place_id=DemoPlace_StudioA&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&destination_place_id=DemoPlace_StudioB&travelmode=two-wheeler",
+          "operators": [
+            "GoShare"
+          ]
+        },
+        {
+          "mode": "mrt",
+          "label": "捷運",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭捷運的路線。"
+        },
+        {
+          "mode": "bus",
+          "label": "公車",
+          "group": "transit",
+          "available": true,
+          "travelMin": 18,
+          "leaveAt": "11:35",
+          "arriveAt": "11:53",
+          "slackMin": 52,
+          "feasible": true,
+          "fastest": false,
+          "distanceKm": 3.0,
+          "overheadMin": 0,
+          "overheadNote": "時間已含走路和等車",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF1%E8%99%9F&origin_place_id=DemoPlace_StudioA&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&destination_place_id=DemoPlace_StudioB&travelmode=transit",
+          "transfers": 0,
+          "mixed": false,
+          "lines": [
+            "示範 2"
+          ],
+          "board": "示範站牌甲",
+          "alight": "示範站牌乙"
+        },
+        {
+          "mode": "tra",
+          "label": "火車",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭火車的路線。"
+        },
+        {
+          "mode": "hsr",
+          "label": "高鐵",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭高鐵的路線。"
+        },
+        {
+          "mode": "walk",
+          "label": "步行",
+          "group": "walk",
+          "available": false,
+          "reason": "走路要 42 分，超過 25 分鐘就不列。"
+        }
+      ],
+      "polyline": "kwikC_{s|Urg@wiC",
+      "food": [
+        {
+          "placeId": "DemoFood_Beef_Leg2",
+          "name": "示範牛肉湯（示範）",
+          "rating": 4.6,
+          "ratingCount": 3200,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.991225,
+            "lng": 120.20936999999999
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 1,
+          "passAt": "11:33",
+          "openKnown": true
+        },
+        {
+          "placeId": "DemoFood_Far_Leg2",
+          "name": "範例遠方小館（示範）",
+          "rating": 4.8,
+          "ratingCount": 2100,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.989600000000003,
+            "lng": 120.21491999999999
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 7,
+          "passAt": "11:37",
+          "openKnown": false
+        },
+        {
+          "placeId": "DemoFood_Noodle_Leg2",
+          "name": "範例擔仔麵（示範）",
+          "rating": 4.4,
+          "ratingCount": 1900,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.990575,
+            "lng": 120.21159
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 2,
+          "passAt": "11:34",
+          "openKnown": true
+        }
+      ],
+      "gapFood": [
+        {
+          "placeId": "DemoFood_Rice",
+          "name": "示範碗粿（示範）",
+          "rating": 4.6,
+          "ratingCount": 2400,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.9874,
+            "lng": 120.2246
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "distanceM": 160,
+          "openKnown": true
+        },
+        {
+          "placeId": "DemoFood_Tea",
+          "name": "範例冬瓜茶（示範）",
+          "rating": 4.5,
+          "ratingCount": 1100,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.9847,
+            "lng": 120.2238
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "distanceM": 170,
+          "openKnown": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "from": "示範密室館・午夜病院（示範）",
+      "to": "範例實境解謎所・港口的最後一封信（示範）",
+      "earliestDepart": "14:15",
+      "deadline": "14:45",
+      "windowMin": 30,
+      "fastest": "scooter",
+      "feasible": true,
+      "options": [
+        {
+          "mode": "scooter",
+          "label": "機車",
+          "group": "own",
+          "available": true,
+          "travelMin": 22,
+          "leaveAt": "14:15",
+          "arriveAt": "14:37",
+          "slackMin": 8,
+          "feasible": true,
+          "fastest": true,
+          "distanceKm": 8.6,
+          "overheadMin": 3,
+          "overheadNote": "含停車、戴安全帽 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&origin_place_id=DemoPlace_StudioB&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&destination_place_id=DemoPlace_StudioC&travelmode=two-wheeler"
+        },
+        {
+          "mode": "drive",
+          "label": "開車",
+          "group": "own",
+          "available": true,
+          "travelMin": 32,
+          "leaveAt": "14:15",
+          "arriveAt": "14:47",
+          "slackMin": -2,
+          "feasible": false,
+          "fastest": false,
+          "distanceKm": 8.6,
+          "overheadMin": 8,
+          "overheadNote": "含找停車位 8 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&origin_place_id=DemoPlace_StudioB&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&destination_place_id=DemoPlace_StudioC&travelmode=driving"
+        },
+        {
+          "mode": "shared-scooter",
+          "label": "共享機車",
+          "group": "shared",
+          "available": true,
+          "travelMin": 27,
+          "leaveAt": "14:15",
+          "arriveAt": "14:42",
+          "slackMin": 3,
+          "feasible": true,
+          "fastest": false,
+          "distanceKm": 8.6,
+          "overheadMin": 8,
+          "overheadNote": "含找車解鎖 5 分、還車 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&origin_place_id=DemoPlace_StudioB&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&destination_place_id=DemoPlace_StudioC&travelmode=two-wheeler",
+          "operators": [
+            "GoShare"
+          ]
+        },
+        {
+          "mode": "mrt",
+          "label": "捷運",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭捷運的路線。"
+        },
+        {
+          "mode": "bus",
+          "label": "公車",
+          "group": "transit",
+          "available": true,
+          "travelMin": 35,
+          "leaveAt": "14:20",
+          "arriveAt": "14:55",
+          "slackMin": -10,
+          "feasible": false,
+          "fastest": false,
+          "distanceKm": 8.3,
+          "overheadMin": 0,
+          "overheadNote": "時間已含走路和等車",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E6%9D%B1%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF2%E8%99%9F&origin_place_id=DemoPlace_StudioB&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&destination_place_id=DemoPlace_StudioC&travelmode=transit",
+          "transfers": 0,
+          "mixed": false,
+          "lines": [
+            "示範 2"
+          ],
+          "board": "示範站牌甲",
+          "alight": "示範站牌乙"
+        },
+        {
+          "mode": "tra",
+          "label": "火車",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭火車的路線。"
+        },
+        {
+          "mode": "hsr",
+          "label": "高鐵",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭高鐵的路線。"
+        },
+        {
+          "mode": "walk",
+          "label": "步行",
+          "group": "walk",
+          "available": false,
+          "reason": "走路要 1 小時 55 分，超過 25 分鐘就不列。"
+        }
+      ],
+      "polyline": "wnhkCwex|UgzAffK",
+      "food": [
+        {
+          "placeId": "DemoFood_Far_Leg3",
+          "name": "範例遠方小館（示範）",
+          "rating": 4.8,
+          "ratingCount": 2100,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.995760000000004,
+            "lng": 120.18624
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 7,
+          "passAt": "14:31",
+          "openKnown": false
+        },
+        {
+          "placeId": "DemoFood_Noodle_Leg3",
+          "name": "範例擔仔麵（示範）",
+          "rating": 4.4,
+          "ratingCount": 1900,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.993570000000002,
+            "lng": 120.19563
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 2,
+          "passAt": "14:26",
+          "openKnown": true
+        },
+        {
+          "placeId": "DemoFood_Cafe_Leg3",
+          "name": "示範咖啡館（示範）",
+          "rating": 4.5,
+          "ratingCount": 860,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.997220000000002,
+            "lng": 120.17998
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 2,
+          "passAt": "14:31",
+          "openKnown": true
+        }
+      ],
+      "gapFood": []
+    },
+    {
+      "index": 3,
+      "from": "範例實境解謎所・港口的最後一封信（示範）",
+      "to": "今晚住的地方",
+      "earliestDepart": "16:30",
+      "deadline": null,
+      "windowMin": null,
+      "fastest": "scooter",
+      "feasible": null,
+      "options": [
+        {
+          "mode": "scooter",
+          "label": "機車",
+          "group": "own",
+          "available": true,
+          "travelMin": 14,
+          "leaveAt": "16:30",
+          "arriveAt": "16:44",
+          "slackMin": null,
+          "feasible": null,
+          "fastest": true,
+          "distanceKm": 5.1,
+          "overheadMin": 3,
+          "overheadNote": "含停車、戴安全帽 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&origin_place_id=DemoPlace_StudioC&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF9%E8%99%9F&travelmode=two-wheeler"
+        },
+        {
+          "mode": "drive",
+          "label": "開車",
+          "group": "own",
+          "available": true,
+          "travelMin": 22,
+          "leaveAt": "16:30",
+          "arriveAt": "16:52",
+          "slackMin": null,
+          "feasible": null,
+          "fastest": false,
+          "distanceKm": 5.1,
+          "overheadMin": 8,
+          "overheadNote": "含找停車位 8 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&origin_place_id=DemoPlace_StudioC&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF9%E8%99%9F&travelmode=driving"
+        },
+        {
+          "mode": "shared-scooter",
+          "label": "共享機車",
+          "group": "shared",
+          "available": true,
+          "travelMin": 19,
+          "leaveAt": "16:30",
+          "arriveAt": "16:49",
+          "slackMin": null,
+          "feasible": null,
+          "fastest": false,
+          "distanceKm": 5.1,
+          "overheadMin": 8,
+          "overheadNote": "含找車解鎖 5 分、還車 3 分",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&origin_place_id=DemoPlace_StudioC&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF9%E8%99%9F&travelmode=two-wheeler",
+          "operators": [
+            "GoShare"
+          ]
+        },
+        {
+          "mode": "mrt",
+          "label": "捷運",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭捷運的路線。"
+        },
+        {
+          "mode": "bus",
+          "label": "公車",
+          "group": "transit",
+          "available": true,
+          "travelMin": 24,
+          "leaveAt": "16:35",
+          "arriveAt": "16:59",
+          "slackMin": null,
+          "feasible": null,
+          "fastest": false,
+          "distanceKm": 4.9,
+          "overheadMin": 0,
+          "overheadNote": "時間已含走路和等車",
+          "mapsUrl": "https://www.google.com/maps/dir/?api=1&origin=%E5%8F%B0%E5%8D%97%E5%B8%82%E5%AE%89%E5%B9%B3%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF3%E8%99%9F&origin_place_id=DemoPlace_StudioC&destination=%E5%8F%B0%E5%8D%97%E5%B8%82%E4%B8%AD%E8%A5%BF%E5%8D%80%E7%A4%BA%E7%AF%84%E8%B7%AF9%E8%99%9F&travelmode=transit",
+          "transfers": 0,
+          "mixed": false,
+          "lines": [
+            "示範 2"
+          ],
+          "board": "示範站牌甲",
+          "alight": "示範站牌乙"
+        },
+        {
+          "mode": "tra",
+          "label": "火車",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭火車的路線。"
+        },
+        {
+          "mode": "hsr",
+          "label": "高鐵",
+          "group": "transit",
+          "available": false,
+          "reason": "這段沒有適合搭高鐵的路線。"
+        },
+        {
+          "mode": "walk",
+          "label": "步行",
+          "group": "walk",
+          "available": false,
+          "reason": "走路要 1 小時 8 分，超過 25 分鐘就不列。"
+        }
+      ],
+      "polyline": "_jkkCo~k|U~\\gkF",
+      "food": [
+        {
+          "placeId": "DemoFood_Far_Leg4",
+          "name": "範例遠方小館（示範）",
+          "rating": 4.8,
+          "ratingCount": 2100,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.998720000000002,
+            "lng": 120.18388
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 7,
+          "passAt": "16:41",
+          "openKnown": false
+        },
+        {
+          "placeId": "DemoFood_Noodle_Leg4",
+          "name": "範例擔仔麵（示範）",
+          "rating": 4.4,
+          "ratingCount": 1900,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.999440000000003,
+            "lng": 120.17820999999999
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 2,
+          "passAt": "16:36",
+          "openKnown": true
+        },
+        {
+          "placeId": "DemoFood_Cafe_Leg4",
+          "name": "示範咖啡館（示範）",
+          "rating": 4.5,
+          "ratingCount": 860,
+          "address": "（示範地址）",
+          "location": {
+            "lat": 22.998240000000003,
+            "lng": 120.18766
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "detourMin": 2,
+          "passAt": "16:39",
+          "openKnown": true
+        }
+      ],
+      "gapFood": []
+    }
+  ],
+  "stay": {
+    "near": {
+      "label": "範例實境解謎所・港口的最後一封信（示範）",
+      "hotels": [
+        {
+          "placeId": "DemoHotel_Near1",
+          "name": "示範旅店（示範）",
+          "rating": 4.6,
+          "ratingCount": 1800,
+          "address": "台南市（示範地址）",
+          "location": {
+            "lat": 23.004800000000003,
+            "lng": 120.16319999999999
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "website": "https://example.com/demo-hotel",
+          "distanceM": 490,
+          "walkMin": 6
+        },
+        {
+          "placeId": "DemoHotel_Near2",
+          "name": "範例青年旅館（示範）",
+          "rating": 4.7,
+          "ratingCount": 950,
+          "address": "台南市（示範地址）",
+          "location": {
+            "lat": 22.9948,
+            "lng": 120.1652
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "website": "https://example.com/demo-hotel",
+          "distanceM": 780,
+          "walkMin": 11
+        },
+        {
+          "placeId": "DemoHotel_Near3",
+          "name": "示範商務飯店（示範）",
+          "rating": 4.3,
+          "ratingCount": 3400,
+          "address": "台南市（示範地址）",
+          "location": {
+            "lat": 23.0028,
+            "lng": 120.1532
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "website": "https://example.com/demo-hotel",
+          "distanceM": 850,
+          "walkMin": 13
+        }
+      ]
+    },
+    "station": {
+      "label": "台南車站",
+      "hotels": [
+        {
+          "placeId": "DemoHotel_Station1",
+          "name": "示範旅店（示範）",
+          "rating": 4.6,
+          "ratingCount": 1800,
+          "address": "台南市（示範地址）",
+          "location": {
+            "lat": 23.0011,
+            "lng": 120.21459999999999
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "website": "https://example.com/demo-hotel",
+          "distanceM": 490,
+          "walkMin": 6
+        },
+        {
+          "placeId": "DemoHotel_Station2",
+          "name": "範例青年旅館（示範）",
+          "rating": 4.7,
+          "ratingCount": 950,
+          "address": "台南市（示範地址）",
+          "location": {
+            "lat": 22.9911,
+            "lng": 120.2166
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "website": "https://example.com/demo-hotel",
+          "distanceM": 780,
+          "walkMin": 11
+        },
+        {
+          "placeId": "DemoHotel_Station3",
+          "name": "示範商務飯店（示範）",
+          "rating": 4.3,
+          "ratingCount": 3400,
+          "address": "台南市（示範地址）",
+          "location": {
+            "lat": 22.9991,
+            "lng": 120.2046
+          },
+          "mapsUrl": "https://www.google.com/maps/search/?api=1&query=%E7%A4%BA%E7%AF%84",
+          "website": "https://example.com/demo-hotel",
+          "distanceM": 850,
+          "walkMin": 13
+        }
+      ]
+    }
+  },
+  "warnings": [],
+  "sharedScooterCheckedOn": "2026-12-08"
+}

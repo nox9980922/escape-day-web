@@ -1,0 +1,21 @@
+{
+  // Cloudflare 的部署設定。這個站是純靜態的：沒有伺服器程式、沒有 build step。
+  // Cloudflare 的新專案一律走 `npx wrangler deploy`，那個指令要靠這個檔案才知道
+  // 「要部署的是只有靜態檔的站」。
+  //
+  // ★ 沒有 "main" 欄位是刻意的：那是 Worker 程式的進入點，這個站沒有伺服器程式。
+  // ★ name 就是網址的第一段：<name>.<帳號子網域>.workers.dev。改名會部署出一個
+  //   「新的」Worker，舊的不會自己消失（要到 Workers & Pages 手動刪），而且後端的
+  //   ALLOWED_ORIGINS 與 Google OAuth 的授權來源都要跟著改。
+  "name": "escape-day-web",
+  "compatibility_date": "2026-12-01",
+
+  // 整個 repo 根目錄就是網站內容。不該公開的檔案列在 .assetsignore。
+  "assets": {
+    "directory": "./",
+
+    // 找不到檔案時回 404，不導回 index.html：這個站的畫面切換都用 ?view= 參數，
+    // 路徑永遠是 /，導回首頁只會把「檔名打錯」偽裝成「頁面正常」。
+    "not_found_handling": "404-page"
+  }
+}
