@@ -87,7 +87,7 @@
         "label": "捷運",
         "group": "transit",
         "overheadMin": 0,
-        "overheadNote": "含輕軌；時間已含走路和等車"
+        "overheadNote": "時間已含走路和等車"
       },
       {
         "key": "bus",

@@ -24,6 +24,10 @@ test('其他每一種圖示都比密室、住宿小，而且疊在它們下面',
   assert.ok(sizeOf('food') < sizeOf('stay'));
 });
 
+test('密室疊在住宿上面（住宿常常就在最後一場旁邊）', () => {
+  assert.ok(zOf('room') > zOf('stay'));
+});
+
 test('不認得的種類退回小圖示', () => {
   assert.equal(sizeOf('something-new'), SIZES.sm);
   assert.equal(zOf('something-new'), 0);

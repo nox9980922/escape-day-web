@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { sortCounties } from '../js/counties.js';
 import { bookingChoice } from '../js/planner.js';
-import { closedText, dcardSearchUrl, starsText } from '../js/reviews.js';
+import { closedText, dcardSearchUrl, searchKeyword, starsText } from '../js/reviews.js';
 import { filterRooms, pushText, roomBody, sortRooms } from '../js/room-data.js';
 import { DEFAULT_LEVELS } from '../js/rooms.js';
 import { emptyBooking } from '../js/draft.js';
@@ -78,6 +78,28 @@ test('營業時間、星星、Dcard 搜尋連結', () => {
   assert.equal(starsText(4.4), '★★★★☆');
   assert.equal(starsText(5), '★★★★★');
   assert.equal(dcardSearchUrl('示範 密室'), 'https://www.dcard.tw/search?query=%E7%A4%BA%E7%AF%84%20%E5%AF%86%E5%AE%A4');
+});
+
+test('店名 → PTT、Dcard 的搜尋關鍵字：拿掉 Google 店名上的裝飾', () => {
+  assert.equal(searchKeyword('【密室逃脫】Demo示範工作室(當日場次請來電預約)'), 'Demo示範');
+  assert.equal(searchKeyword('範例工作室（台北館）'), '範例');
+  assert.equal(searchKeyword('示範密室｜台北最好玩的實境解謎'), '示範密室');
+  assert.equal(searchKeyword('示範工作室－信義店'), '示範');
+  assert.equal(searchKeyword('示範工作室-信義店'), '示範', '中文旁邊的 - 也切');
+  assert.equal(searchKeyword('示範空間-Demo'), '示範空間');
+  assert.equal(searchKeyword('Demo 示範 - 信義店'), 'Demo 示範');
+  assert.equal(searchKeyword('Demo GAME密室逃脫 西門旗艦館'), 'Demo GAME', '結尾的分店名和通稱都拿掉');
+  assert.equal(searchKeyword('DEMO Escape 範例店'), 'DEMO Escape');
+  assert.equal(searchKeyword('範例探案館 示範館'), '範例探案館');
+  assert.equal(searchKeyword('範例探案館'), '範例探案館', '只有一個詞就不當成分店名');
+  assert.equal(searchKeyword('示範密室 - 信義店'), '示範密室');
+  assert.equal(searchKeyword('示範密室逃脫工作室'), '示範');
+  assert.equal(searchKeyword('密室逃脫 | 範例工作室'), '範例', '前一段只剩通稱就用下一段');
+  assert.equal(searchKeyword('【示範】密室逃脫'), '示範', '店名本身在括號裡');
+  assert.equal(searchKeyword('X-Room 示範'), 'X-Room 示範', '前後沒空白的 - 不切');
+  assert.equal(searchKeyword('工作室'), '工作室', '整理完不到 2 個字就用原名');
+  assert.equal(searchKeyword('  示範   密室  '), '示範 密室');
+  assert.equal(searchKeyword(null), '');
 });
 
 test('縣市排序：有密室的在前，掃過但沒有的其次，還沒掃的最後', () => {

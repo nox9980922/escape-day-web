@@ -16,6 +16,44 @@ import { append, badge, clear, el, external, notice, openDialog, spinner } from 
 
 const SPOILER_KIND = { 有雷: 'late', 微雷: 'tight', 無雷: 'ok' };
 
+const DECORATIONS = /【[^】]*】|\[[^\]]*\]|［[^］]*］|〔[^〕]*〕|（[^）]*）|\([^)]*\)/g;
+const BRACKETS = /[【】[\]［］〔〕（）()]/g;
+// 「｜」「|」後面通常是宣傳字，破折號和「-」後面通常是分店名。只有英文字中間、前後沒空白的
+// 「-」不切：那可能是店名的一部分（例如 X-Room）。
+const SEPARATORS = /\s*[|｜－—–]\s*|\s+-\s+|(?<=[\u3400-\u9fff])\s*-\s*|\s*-\s*(?=[\u3400-\u9fff])/;
+// 空白後面最後一個以「店」「館」結尾的詞是分店名，例如「某某 西門旗艦館」「某某 站前店」。
+const BRANCH_TAIL = /\s+\S*[店館]$/;
+const GENERIC_TAIL = /\s*(?:工作室|密室逃脫|實境解謎|實境遊戲)$/;
+
+function nameCore(segment) {
+  let core = segment.replace(/\s+/g, ' ').trim();
+  for (let before = ''; before !== core;) {
+    before = core;
+    core = core.replace(BRANCH_TAIL, '').replace(GENERIC_TAIL, '').trim();
+  }
+  return core;
+}
+
+/**
+ * 店名 → 拿去 PTT、Dcard 搜尋的關鍵字。
+ *
+ * Google 上的店名常加了搜尋用的裝飾，例如「【密室逃脫】某某工作室(當日場次請來電預約)」、
+ * 「某某工作室-晴光店」、「某某 西門旗艦館｜劇本遊戲」。整串拿去搜，幾乎不會出現在文章標題
+ * 裡。所以拿掉括號和裡面的字，切掉「｜」和「-」後面的宣傳字與分店名，再拿掉結尾的分店名和
+ * 「工作室」這類通稱。剩不到 2 個字就換下一段；都不行就改成只拿掉括號符號再試一次（店名
+ * 本身在括號裡的情況，例如「【某某】密室逃脫」），還是不行就用原本的名稱。
+ */
+export function searchKeyword(name) {
+  const original = String(name ?? '').replace(/\s+/g, ' ').trim();
+  for (const text of [original.replace(DECORATIONS, ' '), original.replace(BRACKETS, ' ')]) {
+    for (const segment of text.split(SEPARATORS)) {
+      const core = nameCore(segment);
+      if ([...core].length >= 2) return core;
+    }
+  }
+  return original;
+}
+
 export function dcardSearchUrl(query) {
   return `https://www.dcard.tw/search?query=${encodeURIComponent(query)}`;
 }
@@ -139,8 +177,9 @@ async function fillPtt(box, query) {
 export function openReviews({ room = null, studio = null, county = null }) {
   const placeId = room ? room.placeId : studio?.placeId;
   const title = room ? `${room.studioName}・${room.name}` : studio.name;
-  const pttQuery = room ? room.name : studio.name;
-  const searchQuery = room ? `${room.studioName} ${room.name}` : studio.name;
+  // 主題名稱是自己整理的，照原樣搜；店名可能是 Google 上加了裝飾的名稱，先整理成關鍵字。
+  const pttQuery = room ? room.name : searchKeyword(studio.name);
+  const searchQuery = room ? `${searchKeyword(room.studioName)} ${room.name}` : searchKeyword(studio.name);
 
   const googleBox = el('div', { class: 'review-box', 'aria-live': 'polite' });
   const pttBox = el('div', { class: 'review-box', 'aria-live': 'polite' });

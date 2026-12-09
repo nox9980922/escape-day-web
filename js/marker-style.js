@@ -5,6 +5,8 @@
  * ★ 規則：任何不是密室、住宿的圖示，都不能大於或等於密室與住宿的圖示，在地圖上也
  *   不能蓋在它們上面。tests/markers.test.mjs 會檢查這一份，以及 style.css 的
  *   --marker-lg / --marker-sm 跟這裡的數字一致。
+ * ★ 密室再疊在住宿上面：推薦的住宿常常就在最後一場旁邊（走路幾分鐘），同一層的話，
+ *   後畫的住宿會把那一場的密室圖示整個蓋住。
  * ★ 圖示用 emoji 放在固定大小的圓裡，大小由圓決定，不靠字型大小。
  */
 
@@ -13,7 +15,7 @@ export const SIZES = { lg: 40, sm: 24 };
 export const PRIMARY = ['room', 'stay'];
 
 export const KINDS = {
-  room: { size: 'lg', z: 30, glyph: '🗝️', label: '密室' },
+  room: { size: 'lg', z: 40, glyph: '🗝️', label: '密室' },
   stay: { size: 'lg', z: 30, glyph: '🛏️', label: '住宿' },
   origin: { size: 'sm', z: 20, glyph: '🚩', label: '出發地' },
   end: { size: 'sm', z: 20, glyph: '🏁', label: '終點' },

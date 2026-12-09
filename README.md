@@ -56,7 +56,7 @@ escape-day/                 ← meta repo（不部署）
 
 ### 圖示大小：密室與住宿最大
 
-`js/marker-style.js` 是唯一的規則來源：密室與住宿用大圖示（40px），美食、出發地、終點、交通方式一律用小圖示（24px），在地圖上也疊在密室與住宿下面（zIndex 較小）。時間軸、地圖標記、圖例都從這裡讀。`tests/markers.test.mjs` 檢查「任何其他圖示都不能大於或等於密室與住宿」，以及 `style.css` 的 `--marker-lg`／`--marker-sm` 跟這裡的數字一致。
+`js/marker-style.js` 是唯一的規則來源：密室與住宿用大圖示（40px），美食、出發地、終點、交通方式一律用小圖示（24px），在地圖上也疊在密室與住宿下面（zIndex 較小）。密室又疊在住宿上面：推薦的住宿常常就在最後一場旁邊，同一層會把密室蓋住。時間軸、地圖標記、圖例都從這裡讀。`tests/markers.test.mjs` 檢查「任何其他圖示都不能大於或等於密室與住宿」，以及 `style.css` 的 `--marker-lg`／`--marker-sm` 跟這裡的數字一致。
 
 ### 登入與白名單
 
@@ -336,7 +336,7 @@ Following my friend's boo-king-king:
 
 ### Icon Sizes: Rooms and Lodging Are the Biggest
 
-`js/marker-style.js` is the single source of the rule: rooms and lodging use the large icon (40px); food, start, end and transport modes always use the small icon (24px), and on the map they sit underneath rooms and lodging (lower zIndex). The timeline, map markers and legend all read from it. `tests/markers.test.mjs` checks that no other icon is as large as or larger than the room and lodging icons, and that `--marker-lg`/`--marker-sm` in `style.css` match.
+`js/marker-style.js` is the single source of the rule: rooms and lodging use the large icon (40px); food, start, end and transport modes always use the small icon (24px), and on the map they sit underneath rooms and lodging (lower zIndex). Rooms in turn sit above lodging: the suggested lodging is often right next to the last room, and at the same level it would hide the room. The timeline, map markers and legend all read from it. `tests/markers.test.mjs` checks that no other icon is as large as or larger than the room and lodging icons, and that `--marker-lg`/`--marker-sm` in `style.css` match.
 
 ### Sign-In and the Allowlist
 
